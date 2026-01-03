@@ -1,0 +1,10 @@
+.env
+.vs/
+bin/
+obj/
+data/
+CarCareTracker.csproj.user
+Properties/launchSettings.json
+app-data/
+db-data/
+db-data-corrupted-backup/
